@@ -5,7 +5,7 @@ public class Course {
     // Constructor Injection
     public Course(String courseName, int duration) {
         this.courseName = courseName;
- this.duration = duration;
+        this.duration = duration;
     }
     // Getters (optional but good practice)
     public String getCourseName() {
@@ -14,8 +14,8 @@ public class Course {
     public int getDuration() {
         return duration;
     }
-@Override
-    public String toString() {
-        return courseName + " (" + duration + " months)";
+    @Override
+        public String toString() {
+            return courseName + " (" + duration + " months)";
+        }
     }
-}

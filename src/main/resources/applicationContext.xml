@@ -13,14 +13,13 @@
 
     <!-- Student Bean -->
     <bean id="student" class="com.klu.Student">
-
         <!-- Constructor Injection -->
-        <constructor-arg value="101"/>
-        <constructor-arg value="ram"/>
+        <constructor-arg value="100"/>
+        <constructor-arg value="Arpan"/>
         <constructor-arg value="2026"/>
-<!-- Setter Injection -->
+        <!-- Setter Injection -->
         <property name="course" ref="course"/>
-        <property name="email" value="ram@klu.edu"/>
+        <property name="email" value="arpan@klu.in"/>
         <property name="phoneNumber" value="9876543210"/>
-</bean>
+    </bean>
 </beans>

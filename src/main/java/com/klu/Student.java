@@ -1,10 +1,10 @@
 package com.klu;
 public class Student {
- private int studentId;
+    private int studentId;
     private String name;
     private int year;
     private Course course;
-   private String email;
+    private String email;
     private String phoneNumber;
 // Constructor Injection
     public Student(int studentId, String name, int year) {
